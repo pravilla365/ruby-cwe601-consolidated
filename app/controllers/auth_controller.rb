@@ -13,7 +13,6 @@ class AuthController < ApplicationController
   def vuln_redirect_8; redirect_to params[:exit_to]; end
   def vuln_redirect_9; redirect_to params[:callback]; end
   def vuln_redirect_10; redirect_to params[:forward]; end
-
   def vuln_redirect_11
     redirect_to params[:return_path]
   end
